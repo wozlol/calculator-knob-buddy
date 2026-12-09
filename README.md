@@ -18,3 +18,7 @@ SparkFun Pro Micro or Arduino Leonardo.
 ## Write-Up
 
 Photos, video and the full story are on [woz.lol](https://woz.lol/vintage-calculator-diy-mouse-knob-buddy-for-cyberpunk-retro-futurism/).
+
+## License
+
+MIT, see [LICENSE](LICENSE).
